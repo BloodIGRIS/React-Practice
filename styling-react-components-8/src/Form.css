@@ -1,0 +1,51 @@
+/* Form Layout using CSS Grid */
+
+.form-container {
+    display: grid;
+    gap: 10px;
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+/* Heading */
+
+.form-container h2 {
+    text-align: center;
+    color: blue;
+}
+
+/* Input Fields and Button */
+
+.form-container input,
+.form-container button {
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* Button Styling */
+
+.form-container button {
+    background-color: green;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Button Hover */
+
+.form-container button:hover {
+    background-color: darkgreen;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .form-container {
+        max-width: 90%;
+        margin: 20px auto;
+    }
+}
